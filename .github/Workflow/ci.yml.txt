@@ -1,0 +1,30 @@
+
+name: My First CI
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: get-code
+        uses: actions/checkout@v4
+
+      - name: Get HTML
+        run: test -f index.html
+
+      - name: Get CSS
+        run: test -f style.css
+
+      - name: Get JavaScript
+        run: test -f script.js
+
+      - name: Test JavaScript Syntax
+        run: node --check script.js
+
+      - name: Success Message
+        run: echo "All test Passed"

@@ -1,3 +1,3 @@
 function ShowMessage(){
-    document.getElementById("message").innerHTML="Yes! Your Button is Working Perfectly"
+    document.getElementById("message").innerHTML="JavaScript is Working Properly!"
 }
